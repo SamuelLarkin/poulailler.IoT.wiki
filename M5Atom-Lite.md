@@ -2,8 +2,8 @@
 
 SKU:C008
 
-![Atom lite](https://docs.m5stack.com/assets/img/product_pics/core/minicore/atom/atom_lite_01.webp)
-![Atom Lite Back](https://docs.m5stack.com/assets/img/product_pics/core/minicore/atom/atom_lite_02.webp)
+![atom_lite_01](https://user-images.githubusercontent.com/7314973/97381643-e1144200-189f-11eb-977d-bd8586fae378.jpg)
+![atom_lite_02](https://user-images.githubusercontent.com/7314973/97381649-e5405f80-189f-11eb-871c-5c051e690575.jpg)
 
 * [ATOM Library](https://github.com/m5stack/M5Atom)
 
@@ -51,6 +51,7 @@ Atom Lite, which has a size of only 24*24mm, is a very compact development board
 
 
 ### EasyLoader
+
 EasyLoader is a concise and fast program writer, which has a built-in case program related to the product. It can be burned to the main control by simple steps to perform a series of function verification. Please install the corresponding driver according to the device type. M5Core host Please click here to view the CP210X driver installation tutorial, M5StickC/V/T/ATOM series can be used without driver)
 
 
@@ -68,7 +69,7 @@ Through the color-changing breathing light program, test whether the RGB LED and
 
 ### Schematic
 
-![Schematics](https://docs.m5stack.com/assets/img/product_pics/core/minicore/atom/ATOM_LITE_SIMPLE_CIRCUT_20200514.webp)
+![ATOM_LITE_SIMPLE_CIRCUT_20200514](https://user-images.githubusercontent.com/7314973/97381652-e7a2b980-189f-11eb-9598-bc189dea53a2.png)
 
 ### Related Link
 Datasheet
