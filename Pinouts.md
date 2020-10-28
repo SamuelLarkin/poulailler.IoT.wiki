@@ -1,5 +1,7 @@
 # Pinout
 
+* [ESP32 Pinout Reference: Which GPIO pins should you use?](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
+
 ## NodeMCU
 
 ![NodeMCUv1 0-pinout](https://user-images.githubusercontent.com/7314973/97381343-4582d180-189f-11eb-9905-2f11e7aab702.png)
