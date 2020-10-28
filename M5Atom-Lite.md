@@ -22,7 +22,8 @@ Atom Lite, which has a size of only 24*24mm, is a very compact development board
 * Program Platform: Arduino、UIFlow
 
 ### Include
-1x ATOM Lite
+
+* 1x ATOM Lite
 
 ### Applications
 * Internet of things terminal controller
@@ -32,21 +33,21 @@ Atom Lite, which has a size of only 24*24mm, is a very compact development board
 
 ### Specification
 | Resources | Parameter |
-| ESP32	240MHz dual core, 600 DMIPS, 520KB SRAM, Wi-Fi, dual mode Bluetooth
-| Flash	4MB
-| Power Input	5V @ 500mA
-| Port	TypeC x 1, GROVE(I2C+I/0+UART) x 1
-| PIN Port	G19, G21，G22，G23，G25, G33
-| RGB LED	SK6812 3535 x 1
-| IR	Infrared transmission
-| Button	Custom button x 1
-| Antenna	2.4G 3D Antenna
-| Operating Temperature	32°F to 104°F ( 0°C to 40°C )
-| net weight	3g
-| Gross weight	12g
-| Product Size	24 x 24 x 10 mm
-| Package Size	24 x 24 x 10 mm
-| Case Material	Plastic ( PC )
+| ESP32 | 240MHz dual core, 600 DMIPS, 520KB SRAM, Wi-Fi, dual mode Bluetooth |
+| Flash | 4MB |
+| Power Input | 5V @ 500mA |
+| Port | TypeC x 1, GROVE(I2C+I/0+UART) x 1 |
+| PIN Port | G19, G21，G22，G23，G25, G33 |
+| RGB LED | SK6812 3535 x 1 |
+| IR | Infrared transmission |
+| Button | Custom button x 1 |
+| Antenna | 2.4G 3D Antenna |
+| Operating Temperature | 32°F to 104°F ( 0°C to 40°C ) |
+| net weight | 3g |
+| Gross weight | 12g |
+| Product Size | 24 x 24 x 10 mm |
+| Package Size | 24 x 24 x 10 mm |
+| Case Material | Plastic ( PC ) |
 
 
 ### EasyLoader
