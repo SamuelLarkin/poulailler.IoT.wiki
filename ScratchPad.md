@@ -122,3 +122,25 @@ Microsoft LifeCam VX-1000
 
 
 [Tasmota - Plugs and Sockets](https://templates.blakadder.com/plug.html)
+
+
+# Debugging
+
+Why is 5 DS18B20 plus one DHT22 not stable?
+
+[Multiple DS18B20 temperature sensor issues](https://forum.arduino.cc/index.php?topic=622993.0)
+
+```
+My tips for reliable DS18B20 bus:
+
+1) Don't use parasite power if possible, its much less robust.
+
+2) Use the standard multidrop connection, not a star network, 4k7 pullup at each end of the bus, add a 100nF decoupling capacitor between Vcc and ground at each sensor and a 100 ohm series resistor between Arduino pin and the bus.
+
+3) Do not connect the bus ground to anything except the Arduino, sensors and decoupling caps
+
+That should maximum the chance of good signaling.  Ideally use twin-core shielded cable, or two twisted pairs (signal+ground, 5V+ground).  Ribbon cable can work if the signal wire is sandwiched between two ground wires
+to shield it.
+
+I've had a 20 sensor network working 24/7 without error following these rules.
+```
