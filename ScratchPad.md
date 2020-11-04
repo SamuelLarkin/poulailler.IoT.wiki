@@ -144,3 +144,7 @@ to shield it.
 
 I've had a 20 sensor network working 24/7 without error following these rules.
 ```
+
+# FastLED
+
+* [FastLED - github](https://github.com/FastLED/FastLED)
