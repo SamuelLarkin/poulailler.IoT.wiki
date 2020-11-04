@@ -42,6 +42,7 @@ Note: When using FastLED lib, the recommended brightness of RGB LED is 20. Pleas
 ## Specification
 
 | Resources | Parameter |
+| ----- | -----|
 | ESP32 | 240MHz dual core, 600 DMIPS, 520KB SRAM, Wi-Fi, dual mode Bluetooth |
 | Flash | 4MB |
 | Power Input | 5V @ 500mA |
@@ -73,13 +74,14 @@ Test whether the RGB LED and keys work normally by using the matrix screen text 
 
 ## Pin Map
 | RGB Led | G27 |
+| ----- | -----|
 | Btn | G39 |
 | IR | G12 |
 | SCL | G21 |
 | SDA | G25 |
 
 
-#Schematic
+# Schematic
 
 ![ATOM_MATRIX_SIMPLE_CIRCUT_20200514](https://user-images.githubusercontent.com/7314973/98174507-fce09f00-1ec2-11eb-9eb6-46b971a2a07d.png)
 
