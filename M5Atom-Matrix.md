@@ -1,3 +1,115 @@
+# ATOM Matrix
+
+SKU:C008-B
+
+![atom_matrix_01](https://user-images.githubusercontent.com/7314973/98174017-23520a80-1ec2-11eb-9430-29c67d6f9121.jpg)
+![atom_matrix_03](https://user-images.githubusercontent.com/7314973/98174068-395fcb00-1ec2-11eb-9689-3c8dfa957940.jpg)
+
+## Tutorial & Quick-Start
+
+Choose the development platform you want to use, view the corresponding tutorial & quick-Start.
+
+[UIFlow](https://docs.m5stack.com/#/zh_CN/quick_start/atom/atom_quick_start_uiflow)
+[Arduino](https://docs.m5stack.com/#/zh_CN/arduino/arduino_development)
+
+## Description
+
+ATOM Matrix , which has a size of only 24 * 24mm, is the most compact development board in the M5Stack development kit series. It provides more GPIO pins and is very suitable for handy and miniature embedded device development. The main control adopts the ESP32-PICO-D4 chip, which comes integrated with Wi-Fi and Bluetooth technologies and has 4MB of integrated SPI flash memory. The Atom board provides an Infra-Red LED along with the 5 * 5 RGB LED matrix on the panel, a built-in IMU sensor (MPU6886), and a HY2.0 interface. A general purpose programmable button is provied below the RGB Led matrix to enable users to add input support to their various projects. The on-board USB interface (Type-C) enables rapid program uploading and execution. One M2 screw hole is provided on the back for mounting the board.
+
+Note: When using FastLED lib, the recommended brightness of RGB LED is 20. Please do not set it to a high brightness value to avoid damage to the LED and acrylic screen. (In ATOM lib, we have mapped its appropriate brightness range to 0~100)
+
+## Product Features
+
+* ESP32 PICO-based
+* Programmable button
+* 5 * 5 RGB LED matrix panel(WS2812C)
+* Buitl-in Infra-red LED
+* Built-in MPU6886 Inertial Sensor
+* Extendable Pins & Holes
+* Program Platform:Arduino UIFlow
+
+## Include
+
+* 1x ATOM Matrix
+
+## Applications
+
+* Internet of things terminal controller
+* IoT node
+* Wearable peripherals
+
+
+## Specification
+
+| Resources | Parameter |
+| ESP32 | 240MHz dual core, 600 DMIPS, 520KB SRAM, Wi-Fi, dual mode Bluetooth |
+| Flash | 4MB |
+| Power Input | 5V @ 500mA |
+| Port | TypeC x 1, GROVE(I2C+I/0+UART) x 1 |
+| PIN Port | G19, G21，G22，G23，G25, G33 |
+| RGB LED | WS2812C 2020 x 25 |
+| MEMS | MPU6886 |
+| IR | Infrared transmission |
+| Button | Custom button x 1 |
+| Antenna | 2.4G 3D Antenna |
+| Operating Temperature | 32°F to 104°F ( 0°C to 40°C ) |
+| net weight | 3g |
+| Gross weight | 14g |
+| Product Size | 24 x 24 x 14 mm |
+| Package Size | 24 x 24 x 14 mm |
+| Case Material | Plastic ( PC ) |
+
+
+## EasyLoader
+
+EasyLoader is a concise and fast program writer, which has a built-in case program related to the product. It can be burned to the main control by simple steps to perform a series of function verification. Please install the corresponding driver according to the device type. M5Core host [Please click here to view the CP210X driver installation tutorial](https://docs.m5stack.com/#/en/arduino/arduino_development), M5StickC/V/T/ATOM series can be used without driver)
+
+Windows
+
+Description:
+
+Test whether the RGB LED and keys work normally by using the matrix screen text scroll display and key count function.
+
+
+## Pin Map
+| RGB Led | G27 |
+| Btn | G39 |
+| IR | G12 |
+| SCL | G21 |
+| SDA | G25 |
+
+
+#Schematic
+
+![ATOM_MATRIX_SIMPLE_CIRCUT_20200514](https://user-images.githubusercontent.com/7314973/98174507-fce09f00-1ec2-11eb-9eb6-46b971a2a07d.png)
+
+
+## Related Link
+
+### Datasheet
+* [ESP32-PICO](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/core/esp32-pico-d4_datasheet_en.pdf)
+* [MPU6886](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/core/MPU-6886-000193%2Bv1.1_GHIC_en.pdf)
+* [WS2812C-2020](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/WS2812C-2020_V1.2.pdf)
+
+
+## Example
+1. Arduino IDE
+
+* To get the code, please click [here](https://github.com/m5stack/M5Atom)
+* Before compiling the program, please configure the development board as M5StickC
+
+2. UIFlow
+
+* Click [here](https://docs.m5stack.com/#/zh_CN/quick_start/atom/atom_quick_start) to view UIFlow example
+
+## [PURCHASE](https://m5stack.com/collections/m5-core/products/atom-matrix-esp32-development-kit)
+
+
+
+
+
+***
+
 # ATOM Library
 
 ![atom_matrix_01](https://user-images.githubusercontent.com/7314973/98174017-23520a80-1ec2-11eb-9430-29c67d6f9121.jpg)
