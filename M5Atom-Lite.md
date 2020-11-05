@@ -33,6 +33,7 @@ Atom Lite, which has a size of only 24*24mm, is a very compact development board
 
 ### Specification
 | Resources | Parameter |
+| ----- | ----- |
 | ESP32 | 240MHz dual core, 600 DMIPS, 520KB SRAM, Wi-Fi, dual mode Bluetooth |
 | Flash | 4MB |
 | Power Input | 5V @ 500mA |
@@ -63,6 +64,7 @@ Through the color-changing breathing light program, test whether the RGB LED and
 ### Peripherals Pin Map
 
 | RGB Led | G27 |
+| ----- | ----- |
 | Btn | G39 |
 | IR | G12 |
 
