@@ -2,13 +2,17 @@
 
 [Installing Docker and Docker Compose on the Raspberry Pi in 5 Simple Steps](https://dev.to/rohansawant/installing-docker-and-docker-compose-on-the-raspberry-pi-in-5-simple-steps-3mgl)
 
-```
+```bash
 sudo apt-get install -y libffi-dev libssl-dev
 sudo apt-get install -y python python-pip
 sudo apt-get remove python-configparser
 curl -sSL https://get.docker.com | sh
 sudo usermod -aG docker pi
 sudo pip install docker-compose
+```
+
+Portainer is nice to have if you want to have GUI.
+```bash
 docker volume create portainer_data
 docker \
   run \
